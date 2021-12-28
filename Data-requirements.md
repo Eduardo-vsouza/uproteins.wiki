@@ -1,5 +1,5 @@
 There are some files that are required as input to run the pipeline, and some that are optional but recommended.
-  ### Mandatory:
+  ### Mandatory
   Genome sequence (fasta)\
   gtf and gff3 annotation files (if using RNA-Seq data)\
   Proteome (fasta)\
