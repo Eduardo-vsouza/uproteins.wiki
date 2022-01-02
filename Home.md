@@ -1,4 +1,6 @@
-µProteInS is a proteogenomics pipeline that covers every step necessary to identify novel ORFs with less than 100 codons (smORFs) in bacteria. It is divided in five modes: assembly, database, ms, postms, and validate. These should be run in order and must use the same folder as the output directory. To check the modes available for µProteInS at any time, type at the command line: python uProteInS.py --help To see what are the arguments for each different mode, run:
+µProteInS is a proteogenomics pipeline that covers every step necessary to identify novel ORFs with less than 100 codons (smORFs) in bacteria. It is divided in five modes: assembly, database, ms, postms, and validate. These should be run in order and must use the same folder as the output directory. 
+
+To check the modes available for µProteInS at any time, type at the command line: python uProteInS.py --help To see what are the arguments for each different mode, run:
 ```
 $ python uProteInS.py --help 
 ```
